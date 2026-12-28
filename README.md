@@ -44,4 +44,4 @@ npm run preview
 
 امین نوت را با React و TypeScript ساختم تا بتوانید یادداشت‌ها و کارهای روزانه‌تان را بدون ساخت حساب در مرورگر خودتان ذخیره کنید.
 
-[GitHub](https://github.com/aminabdiii) · [LinkedIn](https://www.linkedin.com/in/amin-abdi-340273349/) · [Telegram](https://t.me/AminAP9) · [Instagram](https://www.instagram.com/aminap27_/) · [Email](mailto:aminabdiii2006@gmail.com) · [تماس](https://aminabdi.vercel.app/fa#contact)
+[GitHub](https://github.com/aminabdiii) · [LinkedIn](https://www.linkedin.com/in/amin-abdi-340273349/) · [Telegram](https://t.me/AminAP9) · [Instagram](https://www.instagram.com/aminabdi.work/) · [Email](mailto:aminabdiii2006@gmail.com) · [تماس](https://aminabdi.vercel.app/fa#contact)
