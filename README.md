@@ -37,3 +37,11 @@ npm run preview
 یادداشت‌ها فقط در `localStorage` همین مرورگر با کلید `notes` ذخیره می‌شوند. برای دسترسی به یادداشت‌های قبلی، برنامه را با همان پروتکل، دامنه و پورت و در همان پروفایل مرورگر باز کنید. پاک کردن داده‌های سایت، یادداشت‌ها را نیز حذف می‌کند.
 
 ساختار قبلی شامل `id`، `title`، `description` و `isComplete` حفظ شده است. فیلد `color` اختیاری است. برنامه دادهٔ ناخوانا را بازنویسی نمی‌کند. اگر یادداشت‌ها در برگهٔ دیگری تغییر کنند، پیش از بارگذاری دوباره، متن ویرایش فعلی را کپی کنید.
+
+## دربارهٔ توسعه‌دهنده
+
+[امین عبدی](https://aminabdi.vercel.app/fa)، مهندس نرم‌افزار
+
+امین نوت را با React و TypeScript ساختم تا بتوانید یادداشت‌ها و کارهای روزانه‌تان را بدون ساخت حساب در مرورگر خودتان ذخیره کنید.
+
+[GitHub](https://github.com/aminabdiii) · [LinkedIn](https://www.linkedin.com/in/amin-abdi-340273349/) · [Telegram](https://t.me/AminAP9) · [Instagram](https://www.instagram.com/aminap27_/) · [Email](mailto:aminabdiii2006@gmail.com) · [تماس](https://aminabdi.vercel.app/fa#contact)

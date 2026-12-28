@@ -80,6 +80,8 @@ html:has(dialog[open]) { overflow: hidden; }
 [data-color="peach"] { --paper: var(--peach); }
 
 .shell { width: min(1120px, 100% - 32px); margin-inline: auto; }
+.developer { padding-block: 16px 32px; text-align: center; font-size: .875rem; }
+.developer a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .icon { width: 44px; flex-shrink: 0; }
 .primary, .secondary, .danger {
   min-height: 46px;

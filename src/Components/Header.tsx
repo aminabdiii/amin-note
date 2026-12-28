@@ -59,7 +59,7 @@ export default function Header({ dark, onToggleTheme, query, onSearch }: Props) 
             {dark ? <Sun /> : <Moon />}
           </button>
           <a className="icon" href="https://t.me/AminAP9" target="_blank" rel="noreferrer"
-            title="تلگرام من" aria-label="تلگرام من">
+            title="تلگرام امین عبدی" aria-label="تلگرام امین عبدی">
             <Send />
           </a>
         </div>

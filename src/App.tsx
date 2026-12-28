@@ -205,6 +205,9 @@ export default function App() {
           </section>
         )}
       </main>
+      <footer className="shell developer">
+        <a href="https://aminabdi.vercel.app/fa">امین عبدی</a>، مهندس نرم‌افزار · <a href="https://aminabdi.vercel.app/fa#contact">تماس با من</a>
+      </footer>
 
       {modal?.kind === 'edit' && (
         <Editor note={modal.note} onClose={close} error={error} onSave={(fields) => {
